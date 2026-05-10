@@ -1,0 +1,4 @@
+101,Dr. Hamza,Cardiology,03003199788,Doc!786,2500
+102,Dr. Sara Khan,Dermatology,03111234567,doc456,1500
+103,Dr. Khan,Dermatology,03008838976,k12345,5000
+104,Dr. Naaz,Physiotherapy,03314588456,naaz123,3000
